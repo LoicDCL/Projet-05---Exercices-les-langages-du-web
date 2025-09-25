@@ -1,0 +1,28 @@
+
+header {
+    background-color: #FFCC99;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+main {
+    background-color: #E6F2FF;
+    margin: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+aside {
+    background-color: #B3D9FF;
+    border: 1px solid #CCC;
+}
+
+footer {
+    background-color: #99CC99;
+    border: 1px solid #CCC;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-weight: bold;
+    text-align: center;
+}
